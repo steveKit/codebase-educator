@@ -2,7 +2,7 @@
 name: educator-audit
 description: Audit the educator-briefs vault for link integrity, registry consistency, and section quality. Use when the user asks to "audit the vault", "check educator links", "validate briefs", "fix orphaned links", or "educator audit".
 argument-hint: "[project-name] [--since <duration|date>] [--full] — audit one brief, scope by recency, or force full vault-wide"
-disable-model-invocation: false
+disable-model-invocation: true
 allowed-tools: [Read, Write, Edit, Glob, Grep, Bash, WebFetch]
 ---
 
